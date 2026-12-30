@@ -5,7 +5,7 @@
 ## 💫 About Me
 * **Name:** Jaime Luis M. Demain
 * **Program:** Bachelor of Science in Computer Engineering
-* **Credential:** ([TESDA Computer System Servicing NC II Certificate Holder] (https://drive.google.com/file/d/1ddblWt9JGtagSSsS-nf0dpVcIqrG5yja/view?usp=sharing))
+* **Credential:** [TESDA Computer System Servicing NC II Certificate Holder](https://drive.google.com/file/u/1/d/1ddblWt9JGtagSSsS-nf0dpVcIqrG5yja/view?usp=drive_link)
 
 ### 🌐 Socials
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/jaimeluis.demain)
